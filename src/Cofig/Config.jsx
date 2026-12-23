@@ -5,7 +5,7 @@ import { getFirestore } from 'firebase/firestore';
 
 // Configuración de Firebase
 const firebaseConfig = {
-  apiKey: "AIzaSyCitNrkrTkMArm83gclYSw9fMl4qSKtESE",
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
   authDomain: "citizentest-e1260.firebaseapp.com",
   projectId: "citizentest-e1260",
   storageBucket: "citizentest-e1260.firebasestorage.app",

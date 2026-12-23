@@ -61,7 +61,7 @@ function Footer() {
       <div className="footer-bottom">
 
         <p>
-          © {new Date().getFullYear()} CitizenTest. All rights reserved.
+          © {new Date().getFullYear()} CitizenTest. All rights reserved .
         </p>
 
         <p>Learn · Practice · Succeed</p>

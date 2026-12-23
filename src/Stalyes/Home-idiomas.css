@@ -1,0 +1,19 @@
+/* ===== AJUSTES PARA IDIOMAS ===== */
+.home section { scroll-margin-top: 85px; }
+.home h1, .home h2, .home h3, .home p { overflow-wrap: break-word; }
+.btn-primary, .btn-secondary, .cta-button { text-align: center; padding-block: 12px; }
+
+/* Árabe e hindi: sin espaciado entre letras y con más altura de línea */
+.home:lang(ar) *, .home:lang(hi) * { letter-spacing: 0; }
+.home:lang(ar) h1, .home:lang(ar) h2,
+.home:lang(hi) h1, .home:lang(hi) h2 { line-height: 1.4; }
+
+/* Árabe: derecha a izquierda */
+[dir="rtl"] .popular-label { right: auto; left: 20px; }
+[dir="rtl"] .step-number { right: auto; left: 25px; }
+[dir="rtl"] .hero-floating-card { left: auto; right: -45px; }
+[dir="rtl"] .cta-decoration { right: auto; left: 0; }
+
+@media (max-width: 480px) {
+  [dir="rtl"] .hero-floating-card { right: -8px; }
+}
